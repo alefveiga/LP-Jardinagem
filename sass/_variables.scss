@@ -1,0 +1,40 @@
+// Cores principais
+$color-primary: #388E3C;
+$color-secondary: #81C784;
+$color-accent: #A5D6A7;
+$color-dark: #222;
+$color-light: #F7FAF8;
+$color-muted: #6B7280;
+$color-white: #fff;
+$color-black: #000;
+$color-error: #D32F2F;
+$color-success: #388E3C;
+
+// Fontes
+$font-family: 'Poppins', Arial, sans-serif;
+$font-size-base: 1.6rem;
+$font-size-lg: 2.4rem;
+$font-size-xl: 3.2rem;
+
+// Espaçamentos
+$space-xs: 0.8rem;
+$space-sm: 1.6rem;
+$space-md: 2.4rem;
+$space-lg: 4rem;
+$space-xl: 6.4rem;
+
+// Radius e sombra
+$radius: 1.2rem;
+$radius-sm: 0.6rem;
+$shadow: 0 2px 16px rgba(44, 62, 80, 0.08);
+$shadow-hover: 0 4px 24px rgba(44, 62, 80, 0.12);
+
+// Z-index
+$z-header: 100;
+$z-modal: 200;
+$z-tooltip: 300;
+
+// Breakpoints
+$break-sm: 768px;
+$break-md: 1024px;
+$break-lg: 1280px;

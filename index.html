@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VerdeVivo | Jardinagem & Paisagismo</title>
+  <meta name="description" content="Serviços profissionais de jardinagem e paisagismo. Orçamento gratuito!">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .footer {
+      margin: 0;
+      padding: 0;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header__top-bar">
+      <span style="display:flex;align-items:center;gap:0.6rem;">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" style="vertical-align:middle;display:inline-block;position:relative;top:-5px;" xmlns="http://www.w3.org/2000/svg" aria-label="Logo broto VerdeVivo">
+          <path d="M16 28C16 20 24 18 28 10C22 12 18 16 16 28Z" fill="#388E3C"></path>
+          <path d="M16 28C16 20 8 18 4 10C10 12 14 16 16 28Z" fill="#81C784"></path>
+          <circle cx="16" cy="28" r="2" fill="#388E3C"></circle>
+        </svg>
+        VerdeVivo
+      </span>
+      <button class="header__menu-toggle" aria-label="Abrir menu" onclick="document.querySelector('.header__nav').classList.toggle('active')">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <nav class="header__nav">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+  <img src="assets/img/banner-celular.png" alt="Banner Celular" class="banner-celular">
+  <main>
+    <section class="hero" id="inicio" style="text-align:center;padding:0;margin:0;">
+      <div class="hero__bg" style="background:#388E3C;width:100vw;box-sizing:border-box;position:relative;left:50%;margin-left:-50vw;padding:7.5rem 0 4rem 0;">
+        <div style="display:flex;align-items:center;justify-content:center;gap:3.2rem;padding:0 2rem;border-radius:1.2rem;max-width:1200px;margin:0 auto;flex-wrap:wrap;">
+          <div class="hero__hide-mobile" style="flex:1;min-width:280px;max-width:520px;text-align:left;">
+            <h1 class="hero-title" style="font-size:3.2rem;font-weight:700;color:#fff;margin-bottom:1.2rem;line-height:1.15;">VerdeVivo: Seu jardim, nosso compromisso</h1>
+            <p style="font-size:1.5rem;color:#fff;margin-bottom:2.4rem;max-width:480px;line-height:1.5;">Cuidamos de cada detalhe para que seu espaço verde seja motivo de orgulho e bem-estar.<br>Do projeto ao cuidado diário, oferecemos soluções completas em jardinagem e paisagismo, com atendimento ágil e equipe apaixonada pela natureza.</p>
+            <a href="#contato" class="btn btn--primary" style="font-size:1.3rem;padding:1rem 2.4rem;box-shadow:0 2px 16px rgba(0,0,0,0.18);background:#81C784;color:#222;">Solicite seu orçamento gratuito</a>
+          </div>
+          <div class="hero__hide-mobile" style="flex:1;min-width:280px;max-width:520px;text-align:right;display:flex;justify-content:flex-end;">
+            <img src="assets/img/depositphotos_2019324-stock-photo-lush-garden-in-spring.jpg" alt="Jardim bonito" style="width:100%;max-width:420px;height:340px;object-fit:cover;border-radius:1.2rem;box-shadow:0 2px 24px rgba(44,62,80,0.18);">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="sobre">
+      <div style="display:flex;align-items:center;justify-content:center;gap:3.2rem;background:#F7FAF8;padding:4rem 2rem 4rem 2rem;border-radius:1.2rem;max-width:1100px;margin:0 auto;flex-wrap:wrap;">
+        <div style="flex:1;min-width:280px;max-width:520px;text-align:left;">
+          <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem;">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#81C784"/><path d="M12 28c0-6 8-10 8-10s8 4 8 10" stroke="#388E3C" stroke-width="2" fill="none"/></svg>
+            <h2 style="font-size:2.3rem;color:#388E3C;margin:0;">Quem somos</h2>
+          </div>
+          <p style="font-size:1.25rem;color:#222;line-height:1.7;margin-bottom:1.2rem;">Há mais de <strong>10 anos</strong> cultivando beleza, saúde e sustentabilidade.<br>Nossa equipe é formada por profissionais certificados, apaixonados por transformar ambientes e criar experiências únicas.<br>Trabalhamos com responsabilidade ambiental, criatividade e atenção total às necessidades de cada cliente.</p>
+          <ul style="font-size:1.1rem;color:#388E3C;list-style:none;padding:0;margin:0 0 1.2rem 0;">
+            <li style="margin-bottom:0.6rem;"><svg width="18" height="18" style="vertical-align:middle;margin-right:6px;"><circle cx="9" cy="9" r="9" fill="#A5D6A7"/><path d="M5 9l2.5 2.5L13 7" stroke="#388E3C" stroke-width="2" fill="none"/></svg> Atendimento personalizado</li>
+            <li style="margin-bottom:0.6rem;"><svg width="18" height="18" style="vertical-align:middle;margin-right:6px;"><circle cx="9" cy="9" r="9" fill="#A5D6A7"/><path d="M5 9l2.5 2.5L13 7" stroke="#388E3C" stroke-width="2" fill="none"/></svg> Equipe certificada e apaixonada</li>
+            <li style="margin-bottom:0.6rem;"><svg width="18" height="18" style="vertical-align:middle;margin-right:6px;"><circle cx="9" cy="9" r="9" fill="#A5D6A7"/><path d="M5 9l2.5 2.5L13 7" stroke="#388E3C" stroke-width="2" fill="none"/></svg> Soluções sustentáveis</li>
+            <li><svg width="18" height="18" style="vertical-align:middle;margin-right:6px;"><circle cx="9" cy="9" r="9" fill="#A5D6A7"/><path d="M5 9l2.5 2.5L13 7" stroke="#388E3C" stroke-width="2" fill="none"/></svg> Compromisso com resultados</li>
+          </ul>
+          <span style="color:#81C784;font-weight:600;font-size:1.15rem;">VerdeVivo: seu jardim, nosso compromisso!</span>
+        </div>
+        <div style="flex:1;min-width:280px;max-width:420px;text-align:right;display:flex;justify-content:flex-end;">
+          <img src="assets/img/jardineiro-com-weedwacker-cortando-a-grama-no-jardim_329181-20539.avif" alt="Equipe VerdeVivo" style="width:100%;max-width:340px;border-radius:1rem;box-shadow:0 2px 16px rgba(44,62,80,0.12);">
+        </div>
+      </div>
+    </section>
+    <section class="services" id="servicos">
+  <h2 style="text-align:center;font-size:2.1rem;color:#388E3C;margin-bottom:2.8rem;">O que oferecemos</h2>
+  <div class="services__cards" style="display:flex;flex-wrap:wrap;justify-content:center;gap:2.8rem;">
+        <div class="card" style="max-width:320px;">
+          <img src="assets/img/maos-masculinas-cortando-arbustos-com-tesoura-grande_651396-1549.avif" alt="Jardinagem" style="border-radius:1rem;max-height:160px;object-fit:cover;margin-bottom:1rem;">
+          <h3 style="color:#388E3C;font-size:1.5rem;">Jardinagem Completa</h3>
+          <p style="font-size:1.15rem;">Manutenção, limpeza, podas, adubação e controle de pragas.<br><span style="color:#81C784;font-weight:600;">Seu jardim sempre saudável, bonito e seguro.</span></p>
+        </div>
+        <div class="card" style="max-width:320px;">
+          <img src="assets/img/depositphotos_5452478-stock-photo-garden.jpg" alt="Paisagismo" style="border-radius:1rem;max-height:160px;object-fit:cover;margin-bottom:1rem;">
+          <h3 style="color:#388E3C;font-size:1.5rem;">Paisagismo Personalizado</h3>
+          <p style="font-size:1.15rem;">Projetos exclusivos, escolha de plantas, montagem de vasos e ambientes verdes.<br><span style="color:#81C784;font-weight:600;">Ambientes internos e externos únicos, criados para você.</span></p>
+        </div>
+        <div class="card" style="max-width:320px;">
+          <img src="assets/img/jarro-de-plantas-com-regador_23-2148905231.avif" alt="Áreas Verdes" class="card__img-center" style="border-radius:1rem;max-height:160px;object-fit:cover;margin-bottom:1rem;">
+          <h3 style="color:#388E3C;font-size:1.5rem;">Áreas Verdes Corporativas</h3>
+          <p style="font-size:1.15rem;">Manutenção de áreas comuns, gramados, condomínios e empresas.<br><span style="color:#81C784;font-weight:600;">Soluções sob medida para cada cliente, com garantia de qualidade.</span></p>
+        </div>
+      </div>
+    </section>
+    <div style="height:3.2rem;background:#F7FAF8;"></div>
+    </section>
+    <section class="testimonials" id="depoimentos">
+      <h2 style="text-align:center;font-size:2.1rem;color:#388E3C;margin-bottom:2.8rem;">O que nossos clientes dizem</h2>
+      <div class="carousel" style="text-align:center;max-width:700px;margin:0 auto;">
+        <div class="carousel__item" style="background:#fff;border-radius:1.2rem;box-shadow:0 2px 16px rgba(44,62,80,0.10);padding:2.4rem 2rem;margin-bottom:2rem;display:inline-block;max-width:600px;">
+          <div style="display:flex;align-items:center;justify-content:center;gap:0.8rem;margin-bottom:1rem;">
+            <img src="assets/img/istockphoto-1308087213-612x612.jpg" alt="Ana" style="width:48px;height:48px;border-radius:50%;object-fit:cover;box-shadow:0 2px 8px rgba(44,62,80,0.10);">
+            <div style="text-align:left;">
+              <span style="font-weight:600;color:#388E3C;font-size:1.1rem;">Ana</span><br>
+              <span style="color:#81C784;font-size:1rem;">Residencial Primavera</span>
+            </div>
+            <span style="margin-left:auto;color:#FFD600;font-size:1.4rem;">★★★★★</span>
+          </div>
+          <blockquote style="font-size:1.15rem;color:#222;line-height:1.6;margin:0;">Equipe super dedicada, atendimento rápido e resultado incrível! Meu jardim virou referência no condomínio.</blockquote>
+        </div>
+        <div class="carousel__item" style="background:#fff;border-radius:1.2rem;box-shadow:0 2px 16px rgba(44,62,80,0.10);padding:2.4rem 2rem;margin-bottom:2rem;display:inline-block;max-width:600px;">
+          <div style="display:flex;align-items:center;justify-content:center;gap:0.8rem;margin-bottom:1rem;">
+            <img src="assets/img/depositphotos_5452478-stock-photo-garden.jpg" alt="Carlos" style="width:48px;height:48px;border-radius:50%;object-fit:cover;box-shadow:0 2px 8px rgba(44,62,80,0.10);">
+            <div style="text-align:left;">
+              <span style="font-weight:600;color:#388E3C;font-size:1.1rem;">Carlos</span><br>
+              <span style="color:#81C784;font-size:1rem;">Centro Empresarial</span>
+            </div>
+            <span style="margin-left:auto;color:#FFD600;font-size:1.4rem;">★★★★☆</span>
+          </div>
+          <blockquote style="font-size:1.15rem;color:#222;line-height:1.6;margin:0;">Serviço de qualidade, preço justo e muita atenção aos detalhes. Recomendo para empresas!</blockquote>
+        </div>
+        <div class="carousel__item" style="background:#fff;border-radius:1.2rem;box-shadow:0 2px 16px rgba(44,62,80,0.10);padding:2.4rem 2rem;margin-bottom:2rem;display:inline-block;max-width:600px;">
+          <div style="display:flex;align-items:center;justify-content:center;gap:0.8rem;margin-bottom:1rem;">
+            <img src="assets/img/jardineiro-com-weedwacker-cortando-a-grama-no-jardim_329181-20539.avif" alt="Juliana" style="width:48px;height:48px;border-radius:50%;object-fit:cover;box-shadow:0 2px 8px rgba(44,62,80,0.10);">
+            <div style="text-align:left;">
+              <span style="font-weight:600;color:#388E3C;font-size:1.1rem;">Juliana</span><br>
+              <span style="color:#81C784;font-size:1rem;">Jardim das Flores</span>
+            </div>
+            <span style="margin-left:auto;color:#FFD600;font-size:1.4rem;">★★★★★</span>
+          </div>
+          <blockquote style="font-size:1.15rem;color:#222;line-height:1.6;margin:0;">Transformaram minha varanda em um espaço verde aconchegante. Atendimento nota 10!</blockquote>
+        </div>
+      </div>
+      <div class="carousel__controls" style="text-align:center;margin-top:1.8rem;">
+  <!-- Botões removidos -->
+      </div>
+    </section>
+    </section>
+    <section class="contact" id="contato">
+  <h2 style="text-align:center;font-size:2.1rem;color:#388E3C;margin-bottom:2.8rem;">Solicite seu orçamento ou tire dúvidas</h2>
+  <form id="form-contato" style="max-width:480px;margin:0 auto;display:grid;gap:1.6rem;background:#A5D6A7;padding:2.4rem 2rem;border-radius:1.2rem;box-shadow:0 2px 16px rgba(44,62,80,0.10);">
+        <input type="text" name="nome" placeholder="Seu nome completo" required style="padding:1.2rem;border-radius:0.8rem;border:1px solid #388E3C;font-size:1.1rem;">
+        <input type="email" name="email" placeholder="Seu melhor e-mail" required style="padding:1.2rem;border-radius:0.8rem;border:1px solid #388E3C;font-size:1.1rem;">
+        <input type="tel" name="telefone" placeholder="Seu telefone/WhatsApp" required style="padding:1.2rem;border-radius:0.8rem;border:1px solid #388E3C;font-size:1.1rem;">
+        <textarea name="mensagem" placeholder="Descreva sua necessidade ou dúvida" required style="padding:1.2rem;border-radius:0.8rem;border:1px solid #388E3C;font-size:1.1rem;min-height:100px;"></textarea>
+        <button type="submit" class="btn btn--primary" style="font-size:1.3rem;padding:1.1rem 0;">Quero ser atendido</button>
+      </form>
+    </section>
+    <style>
+      .contact {
+        margin-bottom: 3.6rem;
+      }
+    </style>
+    </section>
+  </main>
+  <footer class="footer">
+  <div style="background:#222;width:100%;box-sizing:border-box;padding:3.2rem 0 1.2rem 0;">
+      <div class="footer__info" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:2.4rem;max-width:1200px;margin:0 auto;">
+      <div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:0.6rem;">
+  <h3 style="color:#388E3C;font-size:1.15rem;margin-bottom:0.8rem;">Contato</h3>
+  <span style="font-size:1rem;color:#fff;">WhatsApp: <a href="https://wa.me/5511999999999" style="color:#fff;text-decoration:none;">(11) 99999-9999</a></span>
+  <span style="font-size:1rem;color:#fff;">Telefone fixo: <a href="tel:1133334444" style="color:#fff;text-decoration:none;">(11) 3333-4444</a></span>
+  <span style="font-size:1rem;color:#fff;">E-mail: <a href="mailto:contato@verdevivo.com" style="color:#fff;text-decoration:none;">contato@verdevivo.com</a></span>
+  <span style="font-size:1rem;color:#fff;">Responsável: João Silva</span>
+  <span style="font-size:1rem;color:#fff;">CNPJ: 12.345.678/0001-99</span>
+      </div>
+      <div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:0.6rem;">
+  <div style="width:100%;display:flex;flex-direction:column;align-items:center;">
+    <h3 style="color:#388E3C;font-size:1.15rem;margin-bottom:0.8rem;display:flex;align-items:center;gap:0.5rem;"><svg width="18" height="18" viewBox="0 0 24 24" fill="#388E3C" style="vertical-align:middle;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Endereço</h3>
+    <span style="font-size:1.08rem;color:#fff;font-weight:500;display:block;text-align:center;">Rua das Palmeiras, 123</span>
+    <span style="font-size:1.08rem;color:#fff;display:block;text-align:center;">Jardim das Flores</span>
+    <span style="font-size:1.08rem;color:#fff;display:block;text-align:center;">São Paulo - SP</span>
+    <span style="font-size:1.08rem;color:#fff;display:block;text-align:center;">CEP: 01234-567</span>
+    <span style="font-size:1.08rem;color:#fff;font-style:italic;display:block;text-align:center;">Próximo ao Parque Central</span>
+  </div>
+      </div>
+      <div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:0.6rem;">
+  <h3 style="color:#388E3C;font-size:1.15rem;margin-bottom:0.8rem;">Horário de atendimento</h3>
+  <span style="font-size:1rem;color:#fff;">Segunda a Sexta: 08h às 18h</span>
+  <span style="font-size:1rem;color:#fff;">Sábado: 08h às 14h</span>
+  <span style="font-size:1rem;color:#fff;">Domingo e feriados: Fechado</span>
+      </div>
+      <div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:0.6rem;">
+        <h3 style="color:#388E3C;font-size:1.15rem;margin-bottom:0.8rem;">Redes sociais</h3>
+        <span style="font-size:1rem;color:#fff;">
+          <a href="https://www.instagram.com/verdevivo" style="color:#fff;text-decoration:none;margin-right:1.2rem;">Instagram</a>
+          <a href="https://www.facebook.com/verdevivo" style="color:#fff;text-decoration:none;margin-right:1.2rem;">Facebook</a>
+          <a href="https://wa.me/5511999999999" style="color:#fff;text-decoration:none;">WhatsApp</a>
+        </span>
+      </div>
+    </div>
+      <p style="text-align:center;color:#388E3C;font-size:1rem;margin-top:0.8rem;">© 2025 VerdeVivo Jardinagem & Paisagismo. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <a href="tel:5511999999999" class="phone-float" aria-label="Telefone">
+    <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="14" cy="14" r="14" fill="#388e3c"/><path d="M19.5 17.2c-.6-.3-1.2-.6-1.8-.9-.3-.2-.7-.1-.9.2l-.7 1c-2.2-1.1-4-2.9-5.1-5.1l1-.7c.3-.2.4-.6.2-.9-.3-.6-.6-1.2-.9-1.8-.2-.3-.6-.4-.9-.3l-1.3.4c-.4.1-.7.5-.7.9 0 5.1 4.1 9.2 9.2 9.2.4 0 .8-.3.9-.7l.4-1.3c.1-.3 0-.7-.3-.9z" fill="#fff"/></svg>
+  </a>
+  <script src="js/script.js"></script>
+</body>
+</html>

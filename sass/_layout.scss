@@ -1,0 +1,26 @@
+// Layout: grid, containers, header, footer
+@import 'mixins';
+.header {
+  position: fixed;
+  top: 0; left: 0; width: 100%;
+  background: $color-light;
+  box-shadow: $shadow;
+  z-index: $z-header;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $space-sm $space-md;
+}
+.main { margin-top: 7.2rem; }
+.footer {
+  background: $color-dark;
+  color: $color-light;
+  padding: $space-lg 0 $space-md 0;
+  text-align: center;
+  font-size: 1.4rem;
+}
+.grid { display: grid; gap: $space-md; }
+@include respond(sm) {
+  .header { flex-direction: column; align-items: flex-start; }
+  .main { margin-top: 9.6rem; }
+}

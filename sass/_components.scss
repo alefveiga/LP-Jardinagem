@@ -1,0 +1,73 @@
+section#inicio.hero {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: $color-primary;
+}
+// Componentes: cards, botões, badge, slider, carrossel
+@import 'variables';
+@import 'mixins';
+.card {
+  background: $color-white;
+  border-radius: $radius;
+  box-shadow: $shadow;
+  padding: $space-md;
+  transition: box-shadow 0.2s, transform 0.2s;
+  &:hover, &:focus { box-shadow: $shadow-hover; transform: translateY(-4px) scale(1.03); }
+}
+.btn {
+  @include btn;
+  background: $color-primary;
+  color: $color-white;
+  &:hover, &:focus { background: $color-secondary; color: $color-dark; }
+}
+.btn--ghost {
+  background: transparent;
+  color: $color-primary;
+  border: 2px solid $color-primary;
+  &:hover, &:focus { background: $color-accent; color: $color-dark; }
+}
+.carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.carousel__item {
+  display: none;
+  padding: $space-md;
+  font-size: 1.5rem;
+}
+.carousel__item.active {
+  display: block;
+}
+.hero__img {
+  border-radius: $radius;
+  box-shadow: $shadow;
+  margin-bottom: $space-md;
+}
+.header__logo span {
+  font-weight: 700;
+  font-size: 2rem;
+  color: $color-primary;
+  margin-left: $space-xs;
+}
+.header__nav a {
+  color: $color-dark;
+  font-weight: 500;
+  font-size: 1.6rem;
+  margin: 0 $space-xs;
+  padding: 0.4rem 0.8rem;
+  border-radius: $radius-sm;
+  transition: background 0.2s, color 0.2s;
+  &:hover, &:focus {
+    background: $color-accent;
+    color: $color-primary;
+    text-decoration: none;
+    outline: none;
+  }
+}
+.footer__social a img {
+  box-shadow: $shadow;
+  transition: box-shadow 0.2s;
+  &:hover, &:focus { box-shadow: $shadow-hover; }
+}
